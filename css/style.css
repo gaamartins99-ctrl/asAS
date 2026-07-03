@@ -1,0 +1,96 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    display: grid;
+    height: 100vh;
+    grid-template-columns: 1fr;
+    grid-template-rows: 80px 1fr 100px;
+    background-image: url(../img/background.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+nav{
+    background-color: rgba(0, 0, 0, 0.493);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+}
+
+.logo{
+    height: 75px;
+    transition-property: transform;
+    transition-timing-function: ease-in;
+    transition-duration: 1s;
+    transition-delay: 2s;
+}
+
+.logo:hover{
+    transform: rotate(360deg);
+}
+
+.menu{
+    display: flex;
+    width: 75%;
+    justify-content: space-around;
+    list-style: none; /*remover marcadoresº*/
+}
+
+.menu li a{
+    text-decoration: none; /*remover sublinhado*/
+    color: #fff;
+    font-weight: 900;
+}
+
+.slogan{
+    color: #fff;
+    text-transform: uppercase;
+    text-shadow: 2px 1px 2px #ccc;
+}
+
+main{
+    display: flex;
+    align-items: center; /*trazer para o meio*/
+    justify-content: center; /*trazer para o centro orizontal*/
+}
+
+footer{ /*RODA pé*/
+    display: flex; /*coloca os elementos em linha*/
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(0, 0, 0, 0.497);
+    color: #fff;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    padding: 10px 15px ;
+    box-sizing: border-box;
+}
+
+.icone-rede{
+    height: 25px;
+}
+
+.link-rede{
+    display: flex;
+    background-color: #ffffffcd;
+    list-style: none;
+    padding: 2px;
+    width: 110px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.link-rede li{
+    height: 25px;
+}
+
+.menu li a:hover{
+    color: rgb(255, 72, 0);
+    font-size: 1,2em;
+}
